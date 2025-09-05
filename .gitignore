@@ -1,0 +1,23 @@
+# Build artifacts
+bin/
+obj/
+*.user
+*.suo
+
+# VS / Rider / VS Code
+.vs/
+*.orig
+*.csproj.user
+*.sln.docstates
+.idea/
+*.iml
+.vscode/
+
+# Logs
+*.log
+
+# Local settings
+Properties/launchSettings.json
+
+# EF design-time stuff (optional)
+**/Migrations/*.Designer.cs
